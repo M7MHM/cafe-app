@@ -1,7 +1,18 @@
-node_modules/
-.next/
-.env.local
-.env
+# Backend
+back/back/bin/
+back/back/obj/
+back/back/*.db
+back/back/*.db-shm
+back/back/*.db-wal
+
+# Frontend
+front/node_modules/
+front/.next/
+front/.env.local
+front/.env
+
+# General
 *.log
-dist/
-build/
+*.user
+.DS_Store
+Thumbs.db
