@@ -1,0 +1,623 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Cafe-app\\back\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Cafe-app\\back\\back\\Migrations\\20260416153414_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:back\\Migrations\\20260416153414_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\services\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\services\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\services\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\services\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\services\\ireviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\services\\ireviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\services\\reviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\services\\reviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\data\\databaseseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\data\\databaseseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\dtos\\cartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\dtos\\cartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\dtos\\reviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\dtos\\reviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\dtos\\ordersummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\dtos\\ordersummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\dtos\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\dtos\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\dtos\\cartitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\dtos\\cartitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\dtos\\productlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\dtos\\productlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|d:\\cafe-app\\back\\back\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936FE4D7-1F3B-4CA0-BC2A-A6E741F1BB95}|back\\back.csproj|solutionrelative:back\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260416153414_InitialCreate.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Migrations\\20260416153414_InitialCreate.cs",
+              "RelativeDocumentMoniker": "back\\Migrations\\20260416153414_InitialCreate.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Migrations\\20260416153414_InitialCreate.cs",
+              "RelativeToolTip": "back\\Migrations\\20260416153414_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T15:34:15.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "back\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "back\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T15:29:37.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Databaseseeder.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Data\\Databaseseeder.cs",
+              "RelativeDocumentMoniker": "back\\Data\\Databaseseeder.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Data\\Databaseseeder.cs",
+              "RelativeToolTip": "back\\Data\\Databaseseeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T15:29:11.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "back\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "back\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T15:28:59.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ReviewDto.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Dtos\\ReviewDto.cs",
+              "RelativeDocumentMoniker": "back\\Dtos\\ReviewDto.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Dtos\\ReviewDto.cs",
+              "RelativeToolTip": "back\\Dtos\\ReviewDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T15:11:57.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OrderSummaryDto.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Dtos\\OrderSummaryDto.cs",
+              "RelativeDocumentMoniker": "back\\Dtos\\OrderSummaryDto.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Dtos\\OrderSummaryDto.cs",
+              "RelativeToolTip": "back\\Dtos\\OrderSummaryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T15:11:38.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrderItemDto.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Dtos\\OrderItemDto.cs",
+              "RelativeDocumentMoniker": "back\\Dtos\\OrderItemDto.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Dtos\\OrderItemDto.cs",
+              "RelativeToolTip": "back\\Dtos\\OrderItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T15:11:24.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "OrderDto.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Dtos\\OrderDto.cs",
+              "RelativeDocumentMoniker": "back\\Dtos\\OrderDto.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Dtos\\OrderDto.cs",
+              "RelativeToolTip": "back\\Dtos\\OrderDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T15:11:09.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CartItemDto.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Dtos\\CartItemDto.cs",
+              "RelativeDocumentMoniker": "back\\Dtos\\CartItemDto.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Dtos\\CartItemDto.cs",
+              "RelativeToolTip": "back\\Dtos\\CartItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T15:10:54.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CartDto.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Dtos\\CartDto.cs",
+              "RelativeDocumentMoniker": "back\\Dtos\\CartDto.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Dtos\\CartDto.cs",
+              "RelativeToolTip": "back\\Dtos\\CartDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T15:10:38.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ProductListDto.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Dtos\\ProductListDto.cs",
+              "RelativeDocumentMoniker": "back\\Dtos\\ProductListDto.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Dtos\\ProductListDto.cs",
+              "RelativeToolTip": "back\\Dtos\\ProductListDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwBEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T15:10:20.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Dtos\\ProductDto.cs",
+              "RelativeDocumentMoniker": "back\\Dtos\\ProductDto.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Dtos\\ProductDto.cs",
+              "RelativeToolTip": "back\\Dtos\\ProductDto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA/wBcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T15:10:02.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Dtos\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "back\\Dtos\\CategoryDto.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Dtos\\CategoryDto.cs",
+              "RelativeToolTip": "back\\Dtos\\CategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T15:09:41.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Mapping\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "back\\Mapping\\MappingProfile.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Mapping\\MappingProfile.cs",
+              "RelativeToolTip": "back\\Mapping\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:53:15.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Dtos\\UserDto.cs",
+              "RelativeDocumentMoniker": "back\\Dtos\\UserDto.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Dtos\\UserDto.cs",
+              "RelativeToolTip": "back\\Dtos\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:48:58.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Program.cs",
+              "RelativeDocumentMoniker": "back\\Program.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Program.cs",
+              "RelativeToolTip": "back\\Program.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAAQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:37:31.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "back\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "back\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAA3wDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:33:23.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "back\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Controllers\\CartController.cs",
+              "RelativeToolTip": "back\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:32:23.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "back\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "back\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA1wFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:31:14.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "back\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "back\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:30:14.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "back\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "back\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:28:09.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ReviewService.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Services\\ReviewService.cs",
+              "RelativeDocumentMoniker": "back\\Services\\ReviewService.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Services\\ReviewService.cs",
+              "RelativeToolTip": "back\\Services\\ReviewService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:25:48.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IReviewService.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Services\\IReviewService.cs",
+              "RelativeDocumentMoniker": "back\\Services\\IReviewService.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Services\\IReviewService.cs",
+              "RelativeToolTip": "back\\Services\\IReviewService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:25:20.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "back\\Services\\OrderService.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Services\\OrderService.cs",
+              "RelativeToolTip": "back\\Services\\OrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:24:05.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Services\\IOrderService.cs",
+              "RelativeDocumentMoniker": "back\\Services\\IOrderService.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Services\\IOrderService.cs",
+              "RelativeToolTip": "back\\Services\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:21:57.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Services\\CartService.cs",
+              "RelativeDocumentMoniker": "back\\Services\\CartService.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Services\\CartService.cs",
+              "RelativeToolTip": "back\\Services\\CartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:20:45.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ICartService.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Services\\ICartService.cs",
+              "RelativeDocumentMoniker": "back\\Services\\ICartService.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Services\\ICartService.cs",
+              "RelativeToolTip": "back\\Services\\ICartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:20:16.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "back\\Services\\ProductService.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Services\\ProductService.cs",
+              "RelativeToolTip": "back\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:19:08.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "back\\Services\\IProductService.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Services\\IProductService.cs",
+              "RelativeToolTip": "back\\Services\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:18:35.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "back\\Services\\CategoryService.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Services\\CategoryService.cs",
+              "RelativeToolTip": "back\\Services\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:17:35.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Services\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "back\\Services\\ICategoryService.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Services\\ICategoryService.cs",
+              "RelativeToolTip": "back\\Services\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:16:41.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "back\\Services\\AuthService.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Services\\AuthService.cs",
+              "RelativeToolTip": "back\\Services\\AuthService.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAYwHcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:15:28.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "back\\Services\\IAuthService.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Services\\IAuthService.cs",
+              "RelativeToolTip": "back\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:14:30.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "back\\Services\\TokenService.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Services\\TokenService.cs",
+              "RelativeToolTip": "back\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:12:32.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "D:\\Cafe-app\\back\\back\\Services\\ITokenService.cs",
+              "RelativeDocumentMoniker": "back\\Services\\ITokenService.cs",
+              "ToolTip": "D:\\Cafe-app\\back\\back\\Services\\ITokenService.cs",
+              "RelativeToolTip": "back\\Services\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:11:35.348Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
